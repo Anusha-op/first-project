@@ -1,3 +1,4 @@
-# My first Project
+## Learning Journey
 
-Yepp i am learning.
+This project is part of my journey in learning programming,
+GitHub, and open-source development.
